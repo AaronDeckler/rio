@@ -6,6 +6,7 @@
   --footer: #3d3d3d;
   --line: #efefef;
   --page-width: 1073px;
+  --page-gutter: 77px;
 }
 
 * {
@@ -31,17 +32,18 @@ img {
 
 .site-shell {
   position: relative;
+  display: flex;
+  flex-direction: column;
   width: min(100%, var(--page-width));
   min-height: 2010px;
   margin: 0 auto;
   background: #ffffff;
-  padding-top: 44px;
+  padding: 44px var(--page-gutter) 46px;
 }
 
 .masthead {
   position: relative;
   height: 157px;
-  margin-left: 81px;
 }
 
 .logo {
@@ -82,13 +84,6 @@ img {
   font-style: italic;
   line-height: 1.5;
   white-space: nowrap;
-}
-
-.intro,
-.topics,
-.schedule,
-.course-note {
-  margin-left: 77px;
 }
 
 .intro {
@@ -195,7 +190,6 @@ h1 strong {
 .schedule {
   width: 590px;
   margin-top: 95px;
-  margin-left: 84px;
 }
 
 .schedule h2 {
@@ -235,7 +229,6 @@ h1 strong {
 .course-note {
   width: 636px;
   margin-top: 27px;
-  margin-left: 89px;
   color: var(--muted);
   font-size: 16px;
   font-style: italic;
@@ -243,11 +236,9 @@ h1 strong {
 }
 
 .footer {
-  position: absolute;
-  left: 81px;
-  right: 81px;
-  bottom: 46px;
+  position: static;
   width: auto;
+  margin-top: auto;
   color: var(--footer);
   font-size: 14px;
   line-height: 1.5;
@@ -318,8 +309,8 @@ h1 strong {
 }
 
 .prose {
-  width: min(720px, calc(100% - 154px));
-  margin: 64px 0 0 77px;
+  width: min(720px, 100%);
+  margin: 64px 0 0;
   color: var(--ink);
 }
 
@@ -444,7 +435,6 @@ h1 strong {
   .masthead {
     height: auto;
     min-height: 96px;
-    margin-left: 0;
   }
 
   .charity-note {
@@ -459,7 +449,6 @@ h1 strong {
   .prose {
     width: auto;
     max-width: 680px;
-    margin-left: 0;
   }
 
   .intro {
