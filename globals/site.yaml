@@ -1,0 +1,22 @@
+social_media_options:
+  - platform: linkedin
+    label: LinkedIn
+    icon: resources/icons/linkedin.svg
+  - platform: facebook
+    label: Facebook
+    icon: resources/icons/facebook.svg
+  - platform: tiktok
+    label: TikTok
+    icon: resources/icons/tiktok.svg
+  - platform: threads
+    label: Threads
+    icon: resources/icons/threads.svg
+  - platform: twitter_x
+    label: Twitter/X
+    icon: resources/icons/twitter-x.svg
+  - platform: youtube
+    label: YouTube
+    icon: resources/icons/youtube.svg
+  - platform: instagram
+    label: Instagram
+    icon: resources/icons/instagram.svg
